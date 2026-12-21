@@ -1,0 +1,36 @@
+{
+  "name": "khan-dental-clinic",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Khan Dental Clinic (Badda Branch) — concept website preview. Built on the Hope Theory Labs React 19 + Vite + Tailwind 4 template (same stack as the Rollers Republic pitch).",
+  "scripts": {
+    "predev": "node scripts/fetch-images.mjs",
+    "dev": "vite",
+    "prebuild": "node scripts/fetch-images.mjs",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "optimize:images": "node scripts/optimize-images.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/fraunces": "^5.0.0",
+    "@fontsource-variable/inter": "^5.0.0",
+    "clsx": "^2.1.1",
+    "framer-motion": "^12.35.1",
+    "lucide-react": "^0.577.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "tailwind-merge": "^3.5.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.2.1",
+    "@types/node": "^24.10.1",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.1.4",
+    "sharp": "^0.35.6",
+    "tailwindcss": "^4.2.1",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.6"
+  }
+}
